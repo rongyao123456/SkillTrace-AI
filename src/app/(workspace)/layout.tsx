@@ -1,5 +1,6 @@
 import { AppShell } from "@/components/app-shell";
+import { AppStateProvider } from "@/lib/app-state";
 
 export default function WorkspaceLayout({ children }: { children: React.ReactNode }) {
-  return <AppShell>{children}</AppShell>;
+  return <AppStateProvider><AppShell>{children}</AppShell></AppStateProvider>;
 }
