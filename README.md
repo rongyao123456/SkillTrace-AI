@@ -4,6 +4,8 @@
 
 > From curriculum to practice, every question has a source.
 
+**[Live demo](https://skilltrace-ai.vercel.app)** · **[Public repository](https://github.com/rongyao123456/SkillTrace-AI)**
+
 SkillTrace AI is a working OpenAI Build Week education-track MVP. It turns original teaching material and curriculum outcomes into atomic knowledge units, source-grounded question sets, auditable quality reviews, teacher-approved practice, and evidence-based student feedback.
 
 The repository is designed to run without an API key. In that configuration the complete product operates in **Demo Mode** with deterministic, high-quality mock data. If `OPENAI_API_KEY` is present, the server-side AI adapter switches to **Live AI** and uses structured outputs through the OpenAI Responses API.
@@ -102,7 +104,7 @@ The repository now includes a judge-ready submission package:
 | Live AI | `OpenAIService`, Responses API structured outputs with `zodTextFormat` |
 | Unit tests | Vitest + Testing Library environment |
 | Core-flow tests | Playwright Chromium |
-| Deployment | Standard Next.js production build; compatible with Vercel or any Node host |
+| Deployment | Production deployment on Vercel at `skilltrace-ai.vercel.app` |
 
 Important folders:
 

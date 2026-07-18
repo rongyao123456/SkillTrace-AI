@@ -62,8 +62,7 @@ Before Build Week, the project owner had the vocational question-bank methodolog
 
 ## Repository / demo fields
 
-- Demo URL: add the deployed HTTPS URL before submission
-- Repository URL: add the public repository URL before submission
+- Demo URL: https://skilltrace-ai.vercel.app
+- Repository URL: https://github.com/rongyao123456/SkillTrace-AI
 - Local demo: `http://localhost:3000`
 - Demo Mode: no API key required
-
