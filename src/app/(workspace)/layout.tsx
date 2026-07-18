@@ -2,5 +2,6 @@ import { AppShell } from "@/components/app-shell";
 import { AppStateProvider } from "@/lib/app-state";
 
 export default function WorkspaceLayout({ children }: { children: React.ReactNode }) {
-  return <AppStateProvider><AppShell>{children}</AppShell></AppStateProvider>;
+  const aiMode = process.env.OPENAI_API_KEY ? "Live AI" : "Demo Mode";
+  return <AppStateProvider><AppShell aiMode={aiMode}>{children}</AppShell></AppStateProvider>;
 }

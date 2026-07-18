@@ -17,7 +17,7 @@ const navItems = [
   { href: "/about", label: "About", icon: CircleHelp },
 ];
 
-export function AppShell({ children }: { children: React.ReactNode }) {
+export function AppShell({ children, aiMode }: { children: React.ReactNode; aiMode: "Demo Mode" | "Live AI" }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   return (
@@ -36,14 +36,14 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           ))}
         </nav>
         <div className="sidebar-foot">
-          <div className="mode-row"><span className="mode-dot" /> <span>Demo Mode</span></div>
-          <p>Local mock AI<br />No API key required</p>
+          <div className="mode-row"><span className="mode-dot" /> <span>{aiMode}</span></div>
+          <p>{aiMode === "Demo Mode" ? <>Local mock AI<br />No API key required</> : <>OpenAI Responses API<br />Structured output enabled</>}</p>
         </div>
       </aside>
       {open && <button className="sidebar-scrim" onClick={() => setOpen(false)} aria-label="Close navigation" />}
       <main className="app-main">
         <div className="app-topline">
-          <div className="mode-row"><span className="mode-dot" /> Demo Mode</div>
+          <div className="mode-row"><span className="mode-dot" /> {aiMode}</div>
           <div className="teacher-chip">TL</div>
         </div>
         {children}
