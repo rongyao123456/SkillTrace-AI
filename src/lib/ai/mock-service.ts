@@ -9,7 +9,8 @@ export class MockAIService implements AIService {
   async alignCurriculum(input: Parameters<AIService["alignCurriculum"]>[0]) {
     return { alignments: input.units.map((unit, index) => ({ unitName: unit.name, curriculumStandardId: input.standards[index % input.standards.length]?.id ?? curriculumStandards[0].id, rationale: "The unit directly supports the stated observable learning outcome.", confidence: 0.94 })) };
   }
-  async generateQuestions() {
+  async generateQuestions(_input: Parameters<AIService["generateQuestions"]>[0]) {
+    void _input;
     const items = questions.filter((question) => question.setId === "set-01");
     return { questions: items.map((question) => ({ type: question.type, stem: question.stem, options: question.options.map(({ label, text, isCorrect }) => ({ label, text, isCorrect })), explanation: question.explanation, sourceQuote: question.sourceQuote, sourcePage: question.sourcePage, knowledgePointId: question.knowledgePointId, curriculumStandardId: question.curriculumStandardId })) };
   }
