@@ -79,6 +79,16 @@ That item cannot enter the publishable bank.
 
 For a short judge-facing version, see [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md).
 
+## Competition Kit
+
+The repository now includes a judge-ready submission package:
+
+- [Build Week pitch deck](outputs/skilltrace-ai-build-week-pitch.pptx) — eight-slide, four-minute presentation
+- [Competition submission copy](submission/SUBMISSION_COPY.md) — short and long form application text
+- [Judge Q&A](submission/JUDGE_QA.md) — concise answers to likely trust, AI and scaling questions
+- [Demo-day checklist](submission/DEMO_DAY_CHECKLIST.md) — deployment, presentation and offline-fallback checks
+- [Demonstration screenshots](submission/screenshots/) — landing, teacher workflow, quality rejection and learning feedback
+
 ## Technical Architecture
 
 | Layer | Implementation |
