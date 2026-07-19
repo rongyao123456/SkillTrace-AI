@@ -1,0 +1,1 @@
+The live adapter assigns GPT-5.6 nine focused, structured tasks: extract knowledge points, align curriculum, generate questions, validate evidence, review answer consistency, detect ambiguity, detect duplicates, review distractors, and generate feedback. Each task has its own schema and JSON output. Without an API key, the same complete flow runs in transparent Demo Mode.

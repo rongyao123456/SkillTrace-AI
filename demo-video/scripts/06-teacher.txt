@@ -1,0 +1,1 @@
+Teachers remain in control. They can inspect the source beside the question, edit the stem and options, approve, reject, request regeneration, bulk approve qualified items, and publish only when all evidence rules pass. These controls update real application state.

@@ -1,0 +1,1 @@
+SkillTrace turns a teacher's source material into an auditable workflow. It reads a short, original Chinese culinary training text, aligns each passage with the curriculum, and creates minimal knowledge units with chapter, page, quotation, confusion points, and review status.

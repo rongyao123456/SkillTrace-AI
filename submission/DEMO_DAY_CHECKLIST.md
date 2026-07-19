@@ -33,7 +33,7 @@
 ## If the network fails
 
 - Use the local Demo Mode production server.
-- If the local browser fails, present the four screenshots in `submission/screenshots/`.
+- If the local browser fails, present the six screenshots in `submission/screenshots/`.
 - Never switch to Live AI during a timed demo unless it was tested immediately beforehand.
 
 ## Final closing line

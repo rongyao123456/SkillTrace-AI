@@ -1,0 +1,1 @@
+For one knowledge unit, the system generates a fixed ten-question set: five single choice, three multiple choice, and two true-or-false questions. Every item binds one knowledge point, one source document, a page number, a supporting quote, a curriculum standard, an explanation, and a quality review.

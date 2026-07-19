@@ -64,5 +64,7 @@ Before Build Week, the project owner had the vocational question-bank methodolog
 
 - Demo URL: https://skilltrace-ai.vercel.app
 - Repository URL: https://github.com/rongyao123456/SkillTrace-AI
+- Demo video file: `outputs/skilltrace-ai-demo.mp4` (2:45, English narration)
+- Public YouTube URL: add after upload
 - Local demo: `http://localhost:3000`
 - Demo Mode: no API key required

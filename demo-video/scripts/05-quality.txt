@@ -1,0 +1,1 @@
+The quality console combines deterministic rules with AI review. It checks source evidence, answer consistency, ambiguity, duplicates, distractors, curriculum alignment, and format. This rejected question introduces information not explicitly supported by the source, so the system prevents it from entering the official bank.
